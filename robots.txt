@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 
 # Block .html extension URLs - use clean URLs instead
-Disallow: /*.html$
+
 
 # Allow specific tools
 Allow: /gen-blog.html
